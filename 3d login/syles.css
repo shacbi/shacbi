@@ -1,0 +1,143 @@
+/* 1. Dib-u-habaynta guud ee loogada */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Qaabka guud ee bacround ka */
+body {
+    background-color: #a09486;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* 3. Sanduuqa weyn ee Login-ka */
+.container {
+    background-color: #b1a495;
+    box-shadow: 8px 8px 20px #0b0604, -6px -6px 15px #d3bda3;
+    padding: 30px;
+    width: 320px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* 4. Cinwaanka Login-ka */
+.container h2 {
+    color: #100202;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+/* 5. Meelaha xogta lagu geliyo */
+.container input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    background-color: #beb1a3;
+    color: #333;
+    box-shadow: inset 5px 5px 10px #dfb8a5,
+                inset -5px -5px 10px #632023;
+    transition: 0.9s;
+}
+
+/* 6. Qoraalka dhexda kujira  ee ka muuqda meelaha xogta lagu geliyo */
+.container input::placeholder {
+    color: #020000;
+}
+
+/* 7. Marka jiirka la dul geeyo meelaha xogta lagu geliyo */
+.container input:hover {
+    transform: translateY(-2px);
+    box-shadow: inset 3px 3px 8px #0c0505,
+                inset -3px -6px 10px #d5aaaa;
+}
+
+/* Astaamaha ku dhex jira meelaha xogta lagu geliyo */
+.input-box {
+    position: relative;
+    width: 100%;
+}
+
+/* Qaabka astaamaha */
+.input-box i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #190101;
+    font-size: 15px;
+}
+
+/* Meel bannaan oo loo sameeyay astaamaha */
+.input-box input {
+    padding-left: 40px;
+}
+
+/* 8. Badhanka gelitaanka */
+.container form > button[type="submit"] {
+    width: 70%;
+    padding: 12px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 98px;
+    background-color: #110707;
+    color: rgb(238, 226, 226);
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 40px 4px 89px #281103;
+    transition: 0.8s;
+}
+
+/* 9. Marka jiirka la dul geeyo badhanka gelitaanka */
+.container form > button[type="submit"]:hover {
+    background-color: #fd2a00;
+    color: #1a0101;
+    transform: translateY(-5px);
+}
+
+/* 10. Marka badhanka gelitaanka la riixo */
+.container form > button[type="submit"]:active {
+    transform: translateY(1px);
+    box-shadow: inset 2px 2px 5px #1c0a01;
+}
+
+/* 11. Habaynta badhamada Login-ka */
+.-login {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+/* Astaamaha baraha bulshada */
+.social-icons {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* Qaabka xiriirrada baraha bulshada */
+.social-icons a {
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(37, 31, 31);
+    transition: 0.4s;
+    margin-top: 20px;
+
+}
+
+/* Marka jiirka la dul geeyo astaamaha baraha bulshada */
+.social-icons a:hover {
+    transform: translateY(-5px);
+    color: #f70505;
+}
